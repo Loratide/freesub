@@ -2,6 +2,8 @@ name: Update Subscriptions
 
 on:
   workflow_dispatch:  # 仅保留手动触发按钮
+  schedule:
+    - cron: '0 0 * * *'  # 每天 00:00 UTC（08:00 CST）自动刷新订阅
 
 jobs:
   build:
