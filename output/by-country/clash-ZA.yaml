@@ -5,13 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 南非 (South Africa) 01 - xiaohe
-  server: 187.55.160.3
+  server: 187.55.160.179
   port: 443
   udp: true
   type: vless
-  uuid: beba0174-8eaa-4061-b1db-ef1481a9b296
+  uuid: 7335723e-8a3e-450e-a192-8c6164c10b97
   tls: true
-  servername: heron-glade.cdn.cachefleet.com
+  servername: alder-fen.cdn.cachefleet.com
   skip-cert-verify: false
   client-fingerprint: qq
   network: grpc
