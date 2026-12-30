@@ -52,7 +52,7 @@ proxies:
     public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
     short-id: 75add29ad308a69f
   servername: aws.amazon.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

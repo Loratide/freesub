@@ -21,29 +21,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇳🇬 尼日利亚 (Nigeria) 03 R63 - xiaohe",
-      "server": "41.73.0.100",
-      "server_port": 30002,
-      "uuid": "593e6509-248a-4d3f-920d-a6bdd4392578",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Ytkb0JZAlJT4zYZIuxxvrw2dRNxFZlCXMsJtDaIHAzk",
-          "short_id": "aa54ec35c3f0edd3"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe",
-      "server": "31.57.98.16",
+      "tag": "🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe",
+      "server": "31.57.98.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -63,7 +42,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe",
+      "tag": "🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe",
       "server": "31.57.98.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -75,15 +54,41 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe",
+      "server": "31.57.98.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇳🇬 尼日利亚 (Nigeria) 06 - xiaohe",
+      "server": "103.97.91.17",
+      "server_port": 2443,
+      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
+      "tls": {
+        "enabled": true,
+        "server_name": "la.freeguard.org",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇳🇬 尼日利亚 (Nigeria) 01 - xiaohe",
         "🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe",
-        "🇳🇬 尼日利亚 (Nigeria) 03 R63 - xiaohe",
+        "🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe",
         "🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe",
-        "🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe"
+        "🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe",
+        "🇳🇬 尼日利亚 (Nigeria) 06 - xiaohe"
       ]
     },
     {
@@ -92,9 +97,10 @@
       "outbounds": [
         "🇳🇬 尼日利亚 (Nigeria) 01 - xiaohe",
         "🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe",
-        "🇳🇬 尼日利亚 (Nigeria) 03 R63 - xiaohe",
+        "🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe",
         "🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe",
-        "🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe"
+        "🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe",
+        "🇳🇬 尼日利亚 (Nigeria) 06 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
